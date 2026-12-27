@@ -90,6 +90,10 @@ The Flipper app is source-first. Build the `.fap` yourself from this repository 
 
 If you are using a custom firmware branch, custom asset packs, or a heavily modified device setup, start by testing from a clean baseline firmware.
 
+## Community Ports
+
+- **M5Stack Cardputer Zero (Raspberry Pi CM0 / Linux):** [tagtinker-cardputer-zero](https://github.com/matcha-0x2A/tagtinker-cardputer-zero) - 100% native C11 port using BCM2837 `PWM0` + `DMA` on GPIO12 (1.25 MHz PP4 carrier) and a 320x170 framebuffer UI.
+
 ## Credits & Background
 
 **TagTinker EE** by **GlitchDaBest** — [github.com/GlitchDaBest/TagTinker-Enhanced](https://github.com/GlitchDaBest/TagTinker-Enhanced)
